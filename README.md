@@ -3,6 +3,7 @@
 # Student Performance Dashboard
 
 A single Bash script sets up a Python environment with uv and launches a Streamlit dashboard. The dashboard shows five students’ scores in Math, English, and Science, then compares their average scores in a bar chart.
+![Student Performance Dashbaord](student-dashboard.jpg)
 
 ## Quick start
 
